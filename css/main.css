@@ -1,0 +1,810 @@
+:root {
+  --font-dark-grey: #4C5866;
+  --font-light-grey: #85859B;
+  --font-grey: #666666;
+  --bg-grey: #EBEBEB;
+  --font-opacity-white: #B5B5BD;
+  --bg-color: #C4C4C4;
+  ;
+  /*Стили для псевдоэлеменов - header*/
+  --font-dark-grey-hover: #7875FE;
+  --font-purple-blue-active: #4946B4;
+  --bg-focus: #DAD9FB;
+
+  /*Стили для псевдоэлементов - кнопки*/
+  --font-border-light-purple: #7875FE;
+  --bg-color-hover: #7875FE;
+  --font-color-focus: #7875FE;
+  --bg-color-focus: #DAD9FB;
+  --bg-color-active: #4946B4;
+
+  /*Стили для псевдоэлементов - тега а*/
+  --font-color-def: #7875FE;
+  --font-color-hover: #4946B4;
+  --bg-color-a-focus: #DAD9FB;
+  --font-color-a-active: #4946B4;
+}
+
+.fl {
+  display: flex;
+}
+
+.header__border {
+  border-bottom: 1px solid #DDDDDD;
+}
+
+.header__container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 28px 0;
+  justify-content: space-between;
+}
+
+.header__img {
+  margin-right: 300px;
+}
+
+.header__nav-box {
+  gap: 60px;
+  align-items: center;
+}
+
+.header__nav-list {
+  gap: 60px;
+  justify-content: left;
+}
+
+/*Псевдоэлементы для навигации*/
+.header__nav-item,
+.header__nav-link {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--font-dark-grey);
+  transition: color 0.3s ease-in 0s;
+}
+
+.header__nav-link:hover {
+  color: var(--font-color-def);
+}
+
+.header__nav-link:active {
+  color: var(--font-color-a-active);
+}
+
+/*.header__nav-link:focus {
+  background-color: var(--bg-color-a-focus);
+}*/
+/*Псевдоэлементы для навигации*/
+
+.header__img-box {
+  gap: 30px;
+}
+
+.header__img-burger {
+  display: none;
+}
+
+.header__img-search {
+  gap: 30px;
+}
+
+.main-section {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.main__container {
+  align-items: stretch;
+  gap: 125px;
+}
+
+.main__box-one {
+  max-width: 445px;
+  padding: 130px 0;
+}
+
+.main__box-img {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.main__header-title {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 1;
+  color: var(--font-dark-grey);
+  margin-bottom: 30px;
+}
+
+.main__header-descr {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--font-light-grey);
+  margin-bottom: 30px;
+}
+
+.main__header-link {
+  display: inline-block;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--font-border-light-purple);
+  border: 1px solid var(--font-border-light-purple);
+  padding: 23px 85px;
+  transition: all 0.3s ease-in 0s;
+}
+
+.main__img {
+  display: block;
+}
+
+.main__header-link:hover {
+  color: #FFFFFF;
+  background-color: var(--bg-color-hover);
+}
+
+.main__header-link:active {
+  color: #FFFFFF;
+  background-color: var(--bg-color-active);
+  transform: scale(95%);
+}
+
+.lesson {
+  background-color: var(--bg-grey);
+  padding: 90px 0;
+}
+
+.lesson__container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.lesson__container-box {
+  justify-content: space-between;
+  margin-bottom: 90px;
+}
+
+.lesson__box {
+  max-width: 350px;
+  border-top: 1px solid #DDDDDD;
+  padding-top: 20px;
+  align-items: center;
+  gap: 30px;
+}
+
+.lesson__title {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--font-grey);
+}
+
+.lesson__descr {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--font-light-grey);
+}
+
+.lesson__main-container {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lesson__main-box {
+  max-width: 350px;
+}
+
+.lesson__main-title {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1;
+  color: var(--font-grey);
+}
+
+.lesson__main-title:first-child {
+  margin-bottom: 20px;
+}
+
+.lesson__main-descr {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--font-light-grey);
+
+}
+
+.lesson__main-descr:first-of-type {
+  margin-bottom: 20px;
+}
+
+.product {
+  max-width: 1140px;
+  margin: 0 auto;
+  justify-content: space-between;
+  padding: 90px 0;
+}
+
+.product__box {
+  max-width: 255px;
+}
+
+.product__box img {
+  margin-bottom: 20px;
+}
+
+.product__title {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1;
+  color: var(--font-grey);
+  margin-bottom: 8px;
+}
+
+.product__subtitle {
+  display: block;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--font-opacity-white);
+  margin-bottom: 8px;
+}
+
+.product__descr {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--font-light-grey);
+  margin-bottom: 20px;
+}
+
+.product__link {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--font-color-def);
+  transition: color 0.3s ease-in 0s;
+}
+
+.product__link:hover {
+  color: var(--font-color-hover);
+}
+
+.product__link:active {
+  color: var(--font-color-a-active);
+}
+
+.bg__color {
+  background-color: var(--bg-grey);
+}
+
+.company {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 90px 0;
+  justify-content: space-between;
+
+}
+
+.company__box {
+  max-width: 255px;
+}
+
+.company__hahnemuehle {
+  border: 1px solid var(--bg-color);
+  padding: 34px 29px 46px 29px;
+}
+
+.company__canson {
+  border: 1px solid var(--bg-color);
+  padding: 41px 35px;
+}
+
+.company__royal {
+  border: 1px solid var(--bg-color);
+  padding: 57px 15px;
+}
+
+.company__fabriano {
+  border: 1px solid var(--bg-color);
+  padding: 55px 23px;
+}
+
+.simple__container {
+  max-width: 1140px;
+  margin: 0 auto;
+  gap: 30px;
+}
+
+.simple__box {
+  max-width: 350px;
+  padding: 115px 0;
+}
+
+.simple__title {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 1;
+  color: var(--font-grey);
+  margin-bottom: 8px;
+}
+
+.simple__descr {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--font-light-grey);
+  margin-bottom: 30px;
+}
+
+.simple__img {
+  display: block;
+  padding-top: 90px;
+}
+
+.footer__bg {
+  background-color: var(--font-dark-grey);
+}
+
+.footer__container {
+  max-width: 1140px;
+  margin: 0 auto;
+  justify-content: space-between;
+  padding: 30px 0;
+  align-items: center;
+}
+
+.footer_box-img {
+  display: flex;
+  gap: 30px;
+}
+
+.footer__sub-bg {
+  background-color: #FFFFFF;
+}
+
+.footer__subtitle {
+  display: block;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 3px 0;
+}
+
+@media (max-width:1160px) {
+  .header__container {
+    max-width: 1160px;
+    flex-wrap: wrap;
+    border-top: 1px solid #DDDDDD;
+    padding: 20px 0;
+    margin: 0;
+  }
+
+  .header__img,
+  .header__nav-list,
+  .header__img-box {
+    padding: 0 40px;
+  }
+
+  .header__nav-box {
+    display: block;
+    order: 1;
+    flex-basis: 100%;
+    border-top: 1px solid #DDDDDD;
+    padding: 0;
+  }
+
+  .header__nav-list {
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+
+  .header__nav-item {
+    transition: background-color 0.3s ease-in 0s;
+  }
+
+  .header__nav-link:focus {
+    padding: 4px;
+  }
+
+  .main__container {
+    padding: 0 40px;
+  }
+
+  .main__container {
+    justify-content: space-between;
+  }
+
+  .main__box-one {
+    max-width: 390px;
+    padding: 65px 0;
+  }
+
+  .main__header-title {
+    font-size: 50px;
+  }
+
+  .main__header-link {
+    transition: background-color 0.3s ease-in 0s;
+  }
+
+  .main__header-link:focus {
+    color: var(--font-color-focus);
+    background-color: var(--bg-color-focus);
+  }
+
+  .lesson__container-box {
+    gap: 30px;
+    padding: 0 40px;
+    align-items: center;
+  }
+
+  .lesson__box {
+    max-width: 210px;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .lesson__main-container {
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 40px;
+  }
+
+  .main__img {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .lesson__main-box {
+    max-width: 330px;
+  }
+
+  .product {
+    display: grid;
+    grid-template-columns: 330px 330px;
+    justify-content: space-evenly;
+    gap: 60px;
+    padding: 60px 40px;
+  }
+
+  .product__box {
+    max-width: 330px;
+  }
+
+  .company {
+    gap: 30px;
+    padding: 60px 40px;
+
+  }
+
+  .company__box {
+    max-width: 150px;
+  }
+
+  .company__hahnemuehle {
+    padding: 20px 17px 27px 17px;
+  }
+
+  .company__canson {
+    padding: 24px 20px;
+  }
+
+  .company__royal {
+    padding: 33px 9px;
+  }
+
+  .company__fabriano {
+    padding: 32px 13px;
+  }
+
+  .simple__container {
+    padding: 60px 0px 0px 40px;
+    justify-content: space-between;
+  }
+
+  .simple__box {
+    max-width: 330px;
+    max-height: 274px;
+    padding: 0;
+  }
+
+  .simple__title {
+    font-size: 30px;
+  }
+
+  .simple__img {
+    padding: 0;
+  }
+
+  .footer__container {
+    padding: 30px 40px;
+  }
+}
+
+@media(max-width:796px) {
+
+  .header__img,
+  .header__img-box,
+  .header__nav-list {
+    padding: 0px 20px;
+  }
+
+  .header__img,
+  .header__img-box {
+    margin-bottom: 10px;
+  }
+
+  .main__container {
+    padding: 0 20px;
+  }
+
+  .main__box-one {
+    max-width: 290px;
+    padding: 60px 0;
+  }
+
+  .main__header-title {
+    font-size: 38px;
+  }
+
+  .main__header-descr {
+    font-size: 16px;
+  }
+
+  .lesson__container {
+    padding: 0 20px;
+  }
+
+  .lesson__container-box {
+    padding: 0;
+  }
+
+  .lesson__box {
+    max-width: 150px;
+  }
+
+  .lesson__main-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+  }
+
+  .lesson__main-box {
+    max-width: 510px;
+  }
+
+  .lesson__main-title {
+    font-size: 24px;
+  }
+
+  .lesson__main-descr {
+    font-size: 16px;
+  }
+
+  .product {
+    grid-template-columns: 240px 240px;
+  }
+
+  .product__box {
+    max-width: 240px;
+  }
+
+  .product__title {
+    font-size: 24px;
+  }
+
+  .product__descr {
+    font-size: 16px;
+  }
+
+  .company {
+    max-width: 510px;
+    display: grid;
+    column-gap: 30px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .company__box {
+    display: flex;
+    align-items: center;
+  }
+
+  .company__hahnemuehle {
+    padding: 33px 27px 43px 27px;
+  }
+
+  .company__canson {
+    padding: 39px 32px;
+  }
+
+  .company__royal {
+    padding: 54px 14px;
+  }
+
+  .company__fabriano {
+    padding: 51.5px 22px;
+  }
+
+  .simple__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+  }
+
+  .simple__box {
+    max-width: 510px;
+    order: 2;
+  }
+
+  .simple__title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .simple__descr {
+    font-size: 16px;
+  }
+
+  .simple__img {
+    order: 1;
+  }
+}
+
+@media (max-width:621px) {
+  .header__container {
+    flex-direction: column;
+    padding: 11px 0 15px 0;
+    text-align: center;
+  }
+
+  .header__img {
+    text-align: center;
+    padding-bottom: 11px;
+    border-bottom: 1px solid #DDDDDD;
+  }
+
+  .header__nav-box {
+    display: none;
+  }
+
+  .header__img-box {
+    justify-content: space-between;
+    padding-top: 15px;
+  }
+
+  .header__img-burger {
+    display: flex;
+    align-items: center;
+  }
+
+  .header__img-search {
+    gap: 30px;
+  }
+  
+  .header__img,
+  .header__img-box {
+    margin: 0;
+  }
+
+  .main__container {
+    justify-content: center;
+    padding: 0 15px;
+  }
+
+  .main__box-one {
+    max-width: 290px;
+  }
+
+  .main__box-img {
+    display: none;
+  }
+
+  .lesson {
+    padding: 60px 0;
+  }
+
+  .lesson__container-box {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .lesson__box {
+    max-width: 290px;
+    flex-direction: row;
+    gap: 30px;
+  }
+
+  .lesson__main-box {
+    max-width: 290px;
+  }
+
+  .product {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding: 60px 15px;
+    align-items: center;
+  }
+
+  .product__box {
+    max-width: 290px;
+  }
+
+  .company {
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+    padding: 60px 30px;
+  }
+  
+  .company__hahnemuehle {
+    padding: 20px 17px 27px 17px;
+  }
+
+  .company__canson {
+    padding: 24px 20px;
+  }
+
+  .company__royal {
+    padding: 33px 9px;
+  }
+
+  .company__fabriano {
+    padding: 32px 13px;
+  }
+
+  .simple__container {
+    padding: 60px 15px;
+  }
+
+  .simple__box {
+    max-width: 290px;
+  }
+
+  .main__header-link {
+    padding: 15px 38px;
+  }
+
+  .footer__container {
+    flex-direction: column;
+    padding: 20px 15px;
+    
+  }
+
+  .footer__logo {
+    padding-bottom: 20px;
+  }
+
+  .footer__border {
+    display: inline-block;
+    border: 1px solid w#dddddd47;
+    width: 290px;
+  }
+
+  .footer_box-img {
+    padding-top: 20px;
+  }
+}
